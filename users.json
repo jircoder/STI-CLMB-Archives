@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "user_id": "user001",
+    "name": "Test User",
+    "email": "user@clmb.sti.archives",
+    "personal_email": "user@example.com",
+    "password": "usertesting",
+    "role": "user",
+    "section": "Test Section",
+    "created_at": "2025-11-06T02:49:46.207Z",
+    "verified": true,
+    "rejected": false,
+    "banned": false,
+    "status": "verified",
+    "raf_path": null
+  },
+  {
+    "id": "2",
+    "user_id": "admin001",
+    "name": "Admin User",
+    "email": "admin@clmb.sti.archives",
+    "personal_email": "admin@example.com",
+    "password": "admin123",
+    "role": "admin",
+    "section": "Admin Section",
+    "created_at": "2025-11-06T02:49:46.207Z",
+    "verified": true,
+    "rejected": false,
+    "banned": false,
+    "status": "verified",
+    "raf_path": null
+  }
+]
